@@ -2,11 +2,15 @@
 
 Bluetooth Priority is a Windows system tray app for choosing your preferred headphones, speakers and microphone, adjusting their volume, and managing paired Bluetooth audio connections. Put your headset before your desk speakers to switch back to the headset automatically when it reconnects.
 
-**[Download Bluetooth Priority 1.1.14 for Windows x64 (portable ZIP)](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/download/v1.1.14/BluetoothPriority-1.1.14-portable-win-x64.zip)** · [Release notes and checksum](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/tag/v1.1.14)
+**[Download Bluetooth Priority 1.1.20 for Windows x64 (portable ZIP)](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/download/v1.1.20/BluetoothPriority-1.1.20-portable-win-x64.zip)** · [Release notes and checksum](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/latest)
 
 Saved you a trip to Windows sound settings? [☕ Buy me a coffee](https://ko-fi.com/istvanv) · [Tip via PayPal](https://paypal.me/foliazo)
 
 [Playback outputs](#playback-outputs-and-priority) · [Microphones](#microphones-and-recording-inputs) · [Volume shortcuts](#volume-mute-and-shortcuts) · [Bluetooth connections](#bluetooth-connections-and-battery)
+
+**Setup and playback gain** · [English guide](docs/SETUP.md) · [Magyar telepítési és dB-útmutató](docs/SETUP.hu.md). Playback gain requires a separately configured Equalizer APO or APO-XT.
+
+For an offline, illustrated guide from an extracted package, open **docs/START-HERE.html** or **docs/START-HERE.hu.html** in your browser.
 
 ## Getting started
 
@@ -16,6 +20,8 @@ Saved you a trip to Windows sound settings? [☕ Buy me a coffee](https://ko-fi.
 4. Click an available device to select and pin it. Click it again, or choose **Restore automatic selection**, to resume automatic playback selection.
 
 The app starts in English. Hungarian is available in Settings or the tray language menu. Escape or a click outside the panel normally hides it. The app keeps running until you choose **Exit** in the tray menu.
+
+Right-click a playback or recording device for **Windows sound settings** or the **Classic Sound window**. Windows can open the selected device page or the main Sound page, depending on the Windows build. The classic window opens on Playback for outputs and Recording for microphones.
 
 ## Playback outputs and priority
 
@@ -27,7 +33,15 @@ The main **Bluetooth Priority** view is the editable playback priority list. It 
 - Playback selection sets and verifies all three Windows default roles (console, multimedia and communications). A short settling delay helps avoid switching during a connection change. Repeated switching conflicts or failures can pause automatic selection.
 - Optional **Switch notifications** report successful playback changes.
 
-The **All audio outputs** view shows currently available outputs in a compact list with Bluetooth devices first in their saved priority order, followed by other outputs ranked by observed playback use. This view does not rewrite your saved priority order. Click a device to pin or unpin it just as in the main view.
+The **All audio outputs** view shows currently available outputs with Bluetooth devices first in their saved priority order, followed by other outputs ranked by observed playback use. Use the number beside a device to change its place in the saved automatic switching order. The number includes disconnected devices, so it can differ from the visible row position. Click a device to pin or unpin it just as in the main view.
+
+### Playback gain
+
+Click a playback device's **dB** value in either playback list to adjust its separate Equalizer APO preamp. **0 dB** adds no gain, **− / +** changes it in 1 dB steps from **−12 to +12 dB**, **0** resets it, and **Undo** reverses the last edit when it has not changed elsewhere. The existing Windows **0–100% volume** remains independent. Positive gain can clip; start at a low listening volume.
+
+This requires Equalizer APO or APO-XT attached to that endpoint's **post-mix** processing slot, Windows audio enhancements enabled and a writable APO profile. Starting with **1.1.17**, the dB button appears only on supported outputs. Open **About → Playback gain setup** from the tray for instructions. Follow the APO device selector's test or restart instructions. Exclusive and RAW playback can bypass system effects.
+
+Values persist by endpoint GUID in a marked block in the active APO `config.txt` (located through the APO registry settings), so each output keeps its own gain on switching, reconnection and app restart. The APO profile is machine audio state, shared by installed and portable editions; it is not carried in portable `Data`. The original profile bytes remain unchanged after the managed prefix, and the existing capture preamp editor remains supported. A first-write backup is saved beside the profile as `config.txt.bluetooth-priority-before-gain.bak`. The app neither installs an APO nor changes endpoint bindings automatically. Manual rollback: exit the app and restore that backup after accounting for any later edits made by other tools.
 
 ### Panel designs
 
@@ -68,6 +82,8 @@ Equalizer APO support requires an existing installation attached to the input, e
 ## Volume, mute and shortcuts
 
 The panel's top bar controls the current default output, or the current default input while the Inputs view is open. Use the **0–100% slider**, percentage readout and **mute/unmute** button. In an output or input view, hold **Ctrl** and scroll with the mouse wheel or a two-finger touchpad gesture to adjust that view's volume.
+
+Setting playback volume to **0%** mutes the output. Raising playback volume restores sound, and lowering it while muted keeps it muted.
 
 Global shortcuts work while the panel is closed and target either output or input volume.
 
