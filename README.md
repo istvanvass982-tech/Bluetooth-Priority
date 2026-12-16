@@ -2,7 +2,17 @@
 
 Bluetooth Priority is a Windows system tray app for choosing your preferred headphones, speakers and microphone, adjusting their volume, and managing paired Bluetooth audio connections. Put your headset before your desk speakers to switch back to the headset automatically when it reconnects.
 
-**[Download Bluetooth Priority 1.1.20 for Windows x64 (portable ZIP)](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/download/v1.1.20/BluetoothPriority-1.1.20-portable-win-x64.zip)** · [Release notes and checksum](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/latest)
+**[Download Bluetooth Priority 1.1.21 for Windows x64 (portable ZIP)](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/download/v1.1.21/BluetoothPriority-1.1.21-portable-win-x64.zip)** · [Release notes and checksum](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/latest)
+
+### New in 1.1.21
+
+The panel keeps its device icons, uses lighter outlines and shows three-digit priority positions in full. An amber notice explains paused switching and gives you a **Resume** button. Playback gain now has a separate device heading, curved Undo arrow and **0 dB** reset.
+
+![Paused output switching with three-digit priorities, Hungarian interface](docs/images/outputs-1121.png)
+
+A failed settings write no longer holds up the device list or the next audio check. A warning stays visible while settings are pending. Recovery keeps the last usable backup. Repeated changes by competing audio controllers pause automatic switching, including microphone changes. Select a device explicitly to pin it, or choose **Resume** to return to automatic selection.
+
+[Previous portable release (1.1.20)](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/tag/v1.1.20)
 
 Saved you a trip to Windows sound settings? [☕ Buy me a coffee](https://ko-fi.com/istvanv) · [Tip via PayPal](https://paypal.me/foliazo)
 
@@ -37,7 +47,7 @@ The **All audio outputs** view shows currently available outputs with Bluetooth 
 
 ### Playback gain
 
-Click a playback device's **dB** value in either playback list to adjust its separate Equalizer APO preamp. **0 dB** adds no gain, **− / +** changes it in 1 dB steps from **−12 to +12 dB**, **0** resets it, and **Undo** reverses the last edit when it has not changed elsewhere. The existing Windows **0–100% volume** remains independent. Positive gain can clip; start at a low listening volume.
+Click a playback device's **dB** value in either playback list to adjust its separate Equalizer APO preamp. **0 dB** adds no gain, **− / +** changes it in 1 dB steps from **−12 to +12 dB**, **0 dB** resets it, and **Undo** reverses the last edit when it has not changed elsewhere. The existing Windows **0–100% volume** remains independent. Positive gain can clip; start at a low listening volume.
 
 This requires Equalizer APO or APO-XT attached to that endpoint's **post-mix** processing slot, Windows audio enhancements enabled and a writable APO profile. Starting with **1.1.17**, the dB button appears only on supported outputs. Open **About → Playback gain setup** from the tray for instructions. Follow the APO device selector's test or restart instructions. Exclusive and RAW playback can bypass system effects.
 
@@ -97,7 +107,7 @@ Opening an output or input view also selects that global volume target. The tray
 
 In **Settings → Edit shortcuts…**, add, replace or remove keyboard and wheel combinations, save your edits, or restore the defaults. An action can have multiple alternative combinations. Each combination needs at least one modifier and can belong to only one action. A shortcut already reserved by another app may be unavailable. Choosing a common gesture such as **Ctrl + wheel** also takes over its usual function in other apps, such as browser zoom.
 
-Settings let you enable or disable global volume shortcuts and quick input/output switching, and choose **Normal** or **Inverted** volume scrolling. The quick-switch setting also controls the Next output shortcut.
+Settings let you enable or disable global volume shortcuts and quick input/output switching, and choose **Normal** or **Inverted** volume scrolling. The **Switch volume target and cycle outputs** setting controls both switching commands. F12 and Windows-key combinations are reserved. Invalid or duplicate saved bindings are skipped individually and reported in the shortcut editor.
 
 ### On-screen volume display
 

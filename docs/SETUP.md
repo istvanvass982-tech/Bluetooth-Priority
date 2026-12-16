@@ -56,7 +56,7 @@ Keep Windows volume low and play a quiet, steady sound. Click the output's **dB*
 | Control | Action |
 |---|---|
 | **− / +** | 1 dB steps, from −12 to +12 dB. |
-| **0** | Reset this output's additional gain. |
+| **0 dB** | Reset this output's additional gain. |
 | **Undo** | Reverse the last adjustment if it has not changed elsewhere. |
 | Top **0–100%** slider | Independent Windows volume. |
 
@@ -77,7 +77,7 @@ Values persist per endpoint in the APO profile across app restarts and output ch
 | Distortion | Reduce gain. Positive digital gain can clip. |
 | Support disappears after a driver update or re-pair | Recheck the endpoint in the APO device selector. |
 
-Use **0** to remove the app's added gain. To detach the APO entirely, uncheck **only that output** in its device selector and follow restart instructions. The app makes `config.txt.bluetooth-priority-before-gain.bak` before its first profile write. Restore a whole older profile only after checking for later edits by other tools.
+Use **0 dB** to remove the app's added gain. To detach the APO entirely, uncheck **only that output** in its device selector and follow restart instructions. The app makes `config.txt.bluetooth-priority-before-gain.bak` before its first profile write. Restore a whole older profile only after checking for later edits by other tools.
 
 ## Official references
 
@@ -86,4 +86,4 @@ Use **0** to remove the app's added gain. To detach the APO entirely, uncheck **
 - [APO-XT releases and installer selection](https://github.com/ripDZL/EqualizerAPO-XT/releases/latest)
 - [APO-XT configuration reference](https://github.com/ripDZL/EqualizerAPO-XT/blob/main/Wiki/github-wiki/Configuration-reference.md)
 
-App instructions reviewed for Bluetooth Priority **1.1.20**. External installers can change.
+App instructions reviewed for Bluetooth Priority **1.1.21**. External installers can change.

@@ -62,7 +62,7 @@ A Bluetooth Priority **0 dB-je nulla hozzáadott erősítést jelent**. Más pro
 | Gomb / érték | Működés |
 |---|---|
 | **− / +** | 1 dB-es lépések, −12 és +12 dB között. |
-| **0** | A hozzáadott erősítés visszaállítása 0 dB-re. |
+| **0 dB** | A hozzáadott erősítés visszaállítása 0 dB-re. |
 | **Visszavonás / Undo** | Az utolsó módosítás visszavonása, ha közben más nem változtatta meg az értéket. |
 | Felső **0–100%** csúszka | A Windows hangereje; a dB-erősítéstől külön működik. |
 
@@ -85,7 +85,7 @@ Az érték eszközönként megmarad az APO-profilban. Másik eszközre váltva a
 
 ## Visszaállítás és mentés
 
-A **0** gomb kikapcsolja a Bluetooth Priority hozzáadott erősítését az adott kimeneten. Az APO teljes leválasztásához a saját eszközválasztójában vedd ki a pipát **csak az érintett kimenetnél**, majd kövesd az újraindítási kérést.
+A **0 dB** gomb kikapcsolja a Bluetooth Priority hozzáadott erősítését az adott kimeneten. Az APO teljes leválasztásához a saját eszközválasztójában vedd ki a pipát **csak az érintett kimenetnél**, majd kövesd az újraindítási kérést.
 
 A Bluetooth Priority első profilírása mellett `config.txt.bluetooth-priority-before-gain.bak` mentés készül. Régi mentéssel csak akkor állíts vissza teljes profilt, ha azóta más program nem módosította azt. Az APO-profil külön a gépen marad: a hordozható alkalmazás `Data` mappájának átmásolása önmagában nem viszi át az APO telepítését vagy bekötését másik gépre.
 
@@ -96,4 +96,4 @@ A Bluetooth Priority első profilírása mellett `config.txt.bluetooth-priority-
 - [APO-XT aktuális kiadás és telepítőválasztás](https://github.com/ripDZL/EqualizerAPO-XT/releases/latest)
 - [APO-XT konfigurációs parancsok](https://github.com/ripDZL/EqualizerAPO-XT/blob/main/Wiki/github-wiki/Configuration-reference.md)
 
-Az alkalmazásra vonatkozó lépéseket a Bluetooth Priority **1.1.20**-as verziójához ellenőriztük. A külső telepítők útvonala és megnevezése változhat.
+Az alkalmazásra vonatkozó lépéseket a Bluetooth Priority **1.1.21**-es verziójához ellenőriztük. A külső telepítők útvonala és megnevezése változhat.
