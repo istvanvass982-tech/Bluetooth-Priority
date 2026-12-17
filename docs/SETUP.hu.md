@@ -56,7 +56,7 @@ A Bluetooth Priority **0 dB-je nulla hozzáadott erősítést jelent**. Más pro
 
 1. Maradjon alacsony a Windows-hangerő. Indíts halk, egyenletes lejátszást.
 2. Kattints a kívánt eszköz **dB** értékére a prioritási vagy a Kimenetek nézetben.
-3. **0 dB → +1 dB → 0 dB** lépéssel ellenőrizd a változást. A felső Windows-hangerő százaléka közben maradjon ugyanannyi.
+3. **0 dB → +1 dB → 0 dB** lépéssel ellenőrizd a változást. Az alsó sávban a Windows hangerejének százalékos értéke maradjon változatlan.
 4. Ha működik, kis lépésekben állítsd be a szükséges erősítést. Recsegés vagy torzítás esetén csökkentsd.
 
 | Gomb / érték | Működés |
@@ -64,11 +64,11 @@ A Bluetooth Priority **0 dB-je nulla hozzáadott erősítést jelent**. Más pro
 | **− / +** | 1 dB-es lépések, −12 és +12 dB között. |
 | **0 dB** | A hozzáadott erősítés visszaállítása 0 dB-re. |
 | **Visszavonás / Undo** | Az utolsó módosítás visszavonása, ha közben más nem változtatta meg az értéket. |
-| Felső **0–100%** csúszka | A Windows hangereje; a dB-erősítéstől külön működik. |
+| Alsó **0–100%** csúszka | A Windows hangereje; a százalék a csúszkától jobbra látható. A dB-erősítés ettől független. |
 
 ![Példa a külön Windows-hangerőre és eszközönkénti dB-editorra](images/playback-gain.png)
 
-*Szemléltető tesztadat: fent 38% Windows-hangerő, az eszköznél +3 dB. A kép nem egy konkrét felhasználó gépének beállítása.*
+*Szemléltető tesztadat: az alsó sávban 38% Windows-hangerő, az eszköznél +3 dB. A kép nem egy konkrét felhasználó gépének beállítása.*
 
 Az érték eszközönként megmarad az APO-profilban. Másik eszközre váltva annak saját értéke érvényesül. Egy **új kimenethez külön APO-bekötés kell**; az egyik fejhallgató beállítása nem kapcsolja be automatikusan a másikat.
 
@@ -96,4 +96,4 @@ A Bluetooth Priority első profilírása mellett `config.txt.bluetooth-priority-
 - [APO-XT aktuális kiadás és telepítőválasztás](https://github.com/ripDZL/EqualizerAPO-XT/releases/latest)
 - [APO-XT konfigurációs parancsok](https://github.com/ripDZL/EqualizerAPO-XT/blob/main/Wiki/github-wiki/Configuration-reference.md)
 
-Az alkalmazásra vonatkozó lépéseket a Bluetooth Priority **1.1.21**-es verziójához ellenőriztük. A külső telepítők útvonala és megnevezése változhat.
+Az alkalmazásra vonatkozó lépéseket a Bluetooth Priority **1.1.22**-es verziójához ellenőriztük. A külső telepítők útvonala és megnevezése változhat.

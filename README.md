@@ -2,17 +2,15 @@
 
 Bluetooth Priority is a Windows system tray app for choosing your preferred headphones, speakers and microphone, adjusting their volume, and managing paired Bluetooth audio connections. Put your headset before your desk speakers to switch back to the headset automatically when it reconnects.
 
-**[Download Bluetooth Priority 1.1.21 for Windows x64 (portable ZIP)](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/download/v1.1.21/BluetoothPriority-1.1.21-portable-win-x64.zip)** · [Release notes and checksum](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/latest)
+**[Download Bluetooth Priority 1.1.22 for Windows x64 (portable ZIP)](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/download/v1.1.22/BluetoothPriority-1.1.22-portable-win-x64.zip)** · [Release notes and checksum](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/latest)
 
-### New in 1.1.21
+### New in 1.1.22
 
-The panel keeps its device icons, uses lighter outlines and shows three-digit priority positions in full. An amber notice explains paused switching and gives you a **Resume** button. Playback gain now has a separate device heading, curved Undo arrow and **0 dB** reset.
+The mute button, volume slider and percentage stay together at the bottom of the panel while you scroll through devices. In **Cove**, the volume controls sit below the navigation tabs.
 
-![Paused output switching with three-digit priorities, Hungarian interface](docs/images/outputs-1121.png)
+![Classic in dark mode with the volume slider below the device list](docs/images/classic-1122.png)
 
-A failed settings write no longer holds up the device list or the next audio check. A warning stays visible while settings are pending. Recovery keeps the last usable backup. Repeated changes by competing audio controllers pause automatic switching, including microphone changes. Select a device explicitly to pin it, or choose **Resume** to return to automatic selection.
-
-[Previous portable release (1.1.20)](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/tag/v1.1.20)
+[Previous portable release (1.1.21)](https://github.com/istvanvass982-tech/Bluetooth-Priority/releases/tag/v1.1.21)
 
 Saved you a trip to Windows sound settings? [☕ Buy me a coffee](https://ko-fi.com/istvanv) · [Tip via PayPal](https://paypal.me/foliazo)
 
@@ -55,7 +53,9 @@ Values persist by endpoint GUID in a marked block in the active APO `config.txt`
 
 ### Panel designs
 
-Open **Settings → Panel design** to switch immediately. **Quiet Panel** uses labeled tabs above the current device. **Cove** uses a narrower panel, rounded device rows and a bottom navigation bar. **Classic** is the default and keeps the compact volume-first layout. Existing style selections are preserved. The tray menu and its submenus follow the Windows taskbar color mode, including high contrast. The separate **Theme** setting chooses system, light or dark appearance. All three designs use the same audio controls, shortcuts and priority settings.
+Open **Settings → Panel design** to switch immediately. **Classic** is the compact default with icons in the header. **Quiet Panel** has labeled tabs above the device list. **Cove** has rounded device rows and tabs just above the volume controls. Existing style selections are preserved. The tray menu and its submenus follow the Windows taskbar color mode, including high contrast. The separate **Theme** setting chooses system, light or dark appearance. All three designs use the same audio controls, shortcuts and priority settings.
+
+![Cove with navigation above the fixed volume bar, Hungarian interface](docs/images/outputs-1122.png)
 
 A short trace follows a change in the audio endpoint while the panel is open. It stops after 300 ms. The volume overlay also follows the selected design.
 
@@ -91,7 +91,7 @@ Equalizer APO support requires an existing installation attached to the input, e
 
 ## Volume, mute and shortcuts
 
-The panel's top bar controls the current default output, or the current default input while the Inputs view is open. Use the **0–100% slider**, percentage readout and **mute/unmute** button. In an output or input view, hold **Ctrl** and scroll with the mouse wheel or a two-finger touchpad gesture to adjust that view's volume.
+The volume bar at the bottom of the panel controls the current default output, or the current default input while the Inputs view is open. Use the **0–100% slider**, percentage readout and **mute/unmute** button below the device list. In an output or input view, hold **Ctrl** and scroll with the mouse wheel or a two-finger touchpad gesture to adjust that view's volume.
 
 Setting playback volume to **0%** mutes the output. Raising playback volume restores sound, and lowering it while muted keeps it muted.
 

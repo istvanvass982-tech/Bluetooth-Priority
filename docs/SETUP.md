@@ -58,7 +58,7 @@ Keep Windows volume low and play a quiet, steady sound. Click the output's **dB*
 | **− / +** | 1 dB steps, from −12 to +12 dB. |
 | **0 dB** | Reset this output's additional gain. |
 | **Undo** | Reverse the last adjustment if it has not changed elsewhere. |
-| Top **0–100%** slider | Independent Windows volume. |
+| Bottom **0–100%** slider | Independent Windows volume; the percentage appears to the right of the slider. |
 
 ![Example of separate Windows volume and playback gain](images/playback-gain.png)
 
@@ -86,4 +86,4 @@ Use **0 dB** to remove the app's added gain. To detach the APO entirely, uncheck
 - [APO-XT releases and installer selection](https://github.com/ripDZL/EqualizerAPO-XT/releases/latest)
 - [APO-XT configuration reference](https://github.com/ripDZL/EqualizerAPO-XT/blob/main/Wiki/github-wiki/Configuration-reference.md)
 
-App instructions reviewed for Bluetooth Priority **1.1.21**. External installers can change.
+App instructions reviewed for Bluetooth Priority **1.1.22**. External installers can change.
